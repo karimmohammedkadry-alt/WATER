@@ -1,0 +1,61 @@
+/* ========================================
+   WATER Design System
+======================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+:root{
+
+    /* Colors */
+
+    --primary:#111111;
+    --secondary:#FAFAFA;
+    --background:#FFFFFF;
+    --surface:#F7F7F7;
+
+    --text:#111111;
+    --text-light:#666666;
+
+    --border:#E8E8E8;
+
+    --success:#22C55E;
+    --danger:#EF4444;
+    --warning:#F59E0B;
+
+    /* Typography */
+
+    --font:'Manrope',sans-serif;
+
+    --h1:64px;
+    --h2:48px;
+    --h3:36px;
+    --h4:28px;
+
+    --body:16px;
+    --small:14px;
+
+    /* Border Radius */
+
+    --radius-sm:8px;
+    --radius-md:14px;
+    --radius-lg:20px;
+    --radius-xl:30px;
+
+    /* Shadow */
+
+    --shadow-sm:0 4px 10px rgba(0,0,0,.05);
+
+    --shadow-md:0 10px 30px rgba(0,0,0,.08);
+
+    --shadow-lg:0 20px 50px rgba(0,0,0,.12);
+
+    /* Transition */
+
+    --transition:.35s ease;
+
+    /* Container */
+
+    --container:1400px;
+
+}
